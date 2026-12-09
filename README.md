@@ -4,7 +4,11 @@ My interests include malware, vulnerability, and exploit research, Rust-based lo
 
 - [CVE-2026-141133](https://cve.org/CVERecord?id=CVE-2026-141133) - NGINX memory disclosure.
 - [CVE-2026-123633](https://cve.org/CVERecord?id=CVE-2026-123633) - NGINX HTTP/2 use-after-free.
+- [CVE-2020-11648](https://cve.org/CVERecord?id=CVE-2020-11648) - Blind SQL injection (reserved).
 - [CVE-2019-19326](https://cve.org/CVERecord?id=CVE-2019-19326) - Silverstripe CMS web cache poisoning.
+- [CVE-2019-14352](https://cve.org/CVERecord?id=CVE-2019-14352) - Joget Workflow CSV injection.
+- [CVE-2019-12997](https://cve.org/CVERecord?id=CVE-2019-12997) - Loopchain command injection.
+- [CVE-2019-12771](https://cve.org/CVERecord?id=CVE-2019-12771) - ThinStation command injection.
 - [CVE-2019-11519](https://cve.org/CVERecord?id=CVE-2019-11519) - nopCommerce XXE in language resource XML import.
 
 ### Projects
